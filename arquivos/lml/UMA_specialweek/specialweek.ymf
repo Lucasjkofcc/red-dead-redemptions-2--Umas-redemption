@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<CPackFileMetaData>
+  <MapDataGroups/>
+  <HDTxdBindingArray/>
+  <imapDependencies/>
+  <imapDependencies_2/>
+  <itypDependencies_2/>
+  <Interiors/>
+  <UNK_MEMBER_0xE4E2A5F7/>
+  <UNK_MEMBER_0x637C584A/>
+  <txdRelationships/>
+  <UNK_MEMBER_0x7DDADF44/>
+  <UNK_MEMBER_0x7F091F5A>
+    <Item key="specialweek_ab">
+      <owner>uma_specialweek_merge</owner>
+      <ownerHd>uma_specialweek_merge</ownerHd>
+      <index1 value="3"/>
+      <index2 value="65535"/>
+    </Item>
+    <Item key="specialweek_m">
+      <owner>uma_specialweek_merge</owner>
+      <ownerHd>uma_specialweek_merge</ownerHd>
+      <index1 value="0"/>
+      <index2 value="2"/>
+    </Item>
+    <Item key="specialweek_nm">
+      <owner>uma_specialweek_merge</owner>
+      <ownerHd>uma_specialweek_merge</ownerHd>
+      <index1 value="1"/>
+      <index2 value="65535"/>
+    </Item>
+  </UNK_MEMBER_0x7F091F5A>
+</CPackFileMetaData>

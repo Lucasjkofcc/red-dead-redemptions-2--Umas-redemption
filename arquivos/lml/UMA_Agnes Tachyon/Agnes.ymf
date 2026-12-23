@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<CPackFileMetaData>
+  <MapDataGroups/>
+  <HDTxdBindingArray/>
+  <imapDependencies/>
+  <imapDependencies_2/>
+  <itypDependencies_2/>
+  <Interiors/>
+  <UNK_MEMBER_0xE4E2A5F7/>
+  <UNK_MEMBER_0x637C584A/>
+  <txdRelationships/>
+  <UNK_MEMBER_0x7DDADF44/>
+  <UNK_MEMBER_0x7F091F5A>
+    <Item key="Agnes_ab">
+      <owner>uma_Agnes_merge</owner>
+      <ownerHd>uma_Agnes_merge</ownerHd>
+      <index1 value="1"/> <!--0x34A79395-->
+      <index2 value="65535"/>
+    </Item>
+    <Item key="Agnes_m">
+      <owner>uma_Agnes_merge</owner>
+      <ownerHd>uma_Agnes_merge</ownerHd>
+      <index1 value="2"/> <!--0x3C2C3F02-->
+      <index2 value="0"/> <!--0x26E9147C-->
+    </Item>
+    <Item key="Agnes_nm">
+      <owner>uma_Agnes_merge</owner>
+      <ownerHd>uma_Agnes_merge</ownerHd>
+      <index1 value="3"/> <!--0xFFD5BA36-->
+      <index2 value="65535"/>
+    </Item>
+  </UNK_MEMBER_0x7F091F5A>
+</CPackFileMetaData>

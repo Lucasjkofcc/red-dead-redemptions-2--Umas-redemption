@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<0x1EDEE47E>
+  <drawableFemale>
+    <Item>
+      <slodMask value="37468160"/>
+      <slodMask1 value="0"/>
+      <slodMask2 value="0"/>
+      <guid>UMA_oguricap_CUT</guid>
+      <guidHd/>
+      <propertyTags>
+        <Item>0x3C4D9AA8</Item>
+        <Item>VESTS</Item>
+        <Item>PLAYER_PED</Item>
+        <Item>ALLOW_CHEST_LOOTING</Item>
+        <Item>0xCFCF2E90</Item>
+        <Item>0x55560D2B</Item>
+        <Item>PLAYER_THREE</Item>
+        <Item>0xB26EFF28</Item>
+        <Item>0x34C65F5F</Item>
+        <Item>0xCD45478C</Item>
+        <Item>0xAA7A628E</Item>
+        <Item>0x7D2A5349</Item>
+        <Item>0xFA59D35E</Item>
+      </propertyTags>
+      <matchTags>
+        <Item>UMA_oguricap_CUT</Item>
+      </matchTags>
+      <restrictions/>
+      <expressions>
+        <Item>
+          <expName>0x845C4F10</expName>
+          <expVal value="-0.02600000"/>
+        </Item>
+      </expressions>
+      <expressionSet/>
+      <lodThresh0 value="0.00000000"/>
+      <lodThresh1 value="0.00000000"/>
+      <slodColor value="0x00000000"/>
+      <slodLayer value="4"/>
+      <shaderId value="1"/>
+      <useTintPalette value="false"/>
+    </Item>
+    <Item>
+      <slodMask value="37468160"/>
+      <slodMask1 value="0"/>
+      <slodMask2 value="0"/>
+      <guid>UMA_oguricap_fr</guid>
+      <guidHd/>
+      <propertyTags>
+        <Item>0x3C4D9AA8</Item>
+        <Item>VESTS</Item>
+        <Item>PLAYER_PED</Item>
+        <Item>ALLOW_CHEST_LOOTING</Item>
+        <Item>0xCFCF2E90</Item>
+        <Item>0x55560D2B</Item>
+        <Item>PLAYER_THREE</Item>
+        <Item>0xB26EFF28</Item>
+        <Item>0x34C65F5F</Item>
+        <Item>0xCD45478C</Item>
+        <Item>0xAA7A628E</Item>
+        <Item>0x7D2A5349</Item>
+        <Item>0xFA59D35E</Item>
+      </propertyTags>
+      <matchTags>
+        <Item>UMA_oguricap_fr</Item>
+      </matchTags>
+      <restrictions/>
+      <expressions>
+        <Item>
+          <expName>0x845C4F10</expName>
+          <expVal value="-0.02600000"/>
+        </Item>
+      </expressions>
+      <expressionSet/>
+      <lodThresh0 value="0.00000000"/>
+      <lodThresh1 value="0.00000000"/>
+      <slodColor value="0x00000000"/>
+      <slodLayer value="4"/>
+      <shaderId value="1"/>
+      <useTintPalette value="false"/>
+    </Item>
+    <Item>
+      <slodMask value="37468160"/>
+      <slodMask1 value="0"/>
+      <slodMask2 value="0"/>
+      <guid>UMA_oguricap_em</guid>
+      <guidHd/>
+      <propertyTags>
+        <Item>0x3C4D9AA8</Item>
+        <Item>VESTS</Item>
+        <Item>PLAYER_PED</Item>
+        <Item>ALLOW_CHEST_LOOTING</Item>
+        <Item>0xCFCF2E90</Item>
+        <Item>0x55560D2B</Item>
+        <Item>PLAYER_THREE</Item>
+        <Item>0xB26EFF28</Item>
+        <Item>0x34C65F5F</Item>
+        <Item>0xCD45478C</Item>
+        <Item>0xAA7A628E</Item>
+        <Item>0x7D2A5349</Item>
+        <Item>0xFA59D35E</Item>
+      </propertyTags>
+      <matchTags>
+        <Item>UMA_oguricap_em</Item>
+      </matchTags>
+      <restrictions/>
+      <expressions>
+        <Item>
+          <expName>0x845C4F10</expName>
+          <expVal value="-0.02600000"/>
+        </Item>
+      </expressions>
+      <expressionSet/>
+      <lodThresh0 value="0.00000000"/>
+      <lodThresh1 value="0.00000000"/>
+      <slodColor value="0x00000000"/>
+      <slodLayer value="4"/>
+      <shaderId value="1"/>
+      <useTintPalette value="false"/>
+    </Item>
+    <Item>
+      <slodMask value="37468160"/>
+      <slodMask1 value="0"/>
+      <slodMask2 value="0"/>
+      <guid>oguricap_tiemline</guid>
+      <guidHd/>
+      <propertyTags>
+        <Item>0x3C4D9AA8</Item>
+        <Item>VESTS</Item>
+        <Item>PLAYER_PED</Item>
+        <Item>ALLOW_CHEST_LOOTING</Item>
+        <Item>0xCFCF2E90</Item>
+        <Item>0x55560D2B</Item>
+        <Item>PLAYER_THREE</Item>
+        <Item>0xB26EFF28</Item>
+        <Item>0x34C65F5F</Item>
+        <Item>0xCD45478C</Item>
+        <Item>0xAA7A628E</Item>
+        <Item>0x7D2A5349</Item>
+        <Item>0xFA59D35E</Item>
+      </propertyTags>
+      <matchTags>
+        <Item>oguricap_tiemline</Item>
+      </matchTags>
+      <restrictions/>
+      <expressions>
+        <Item>
+          <expName>0x845C4F10</expName>
+          <expVal value="-0.02600000"/>
+        </Item>
+      </expressions>
+      <expressionSet/>
+      <lodThresh0 value="0.00000000"/>
+      <lodThresh1 value="0.00000000"/>
+      <slodColor value="0x00000000"/>
+      <slodLayer value="4"/>
+      <shaderId value="1"/>
+      <useTintPalette value="false"/>
+    </Item>
+  </drawableFemale>
+  <albedoFemale>
+    <Item> 
+      <slodMask value="0"/>
+      <slodMask1 value="0"/>
+      <slodMask2 value="0"/>
+      <guid>oguricap_tiemline_ab</guid>
+      <guidHd>oguricap_tiemline_ab</guidHd>
+      <propertyTags/>
+      <matchTags>
+        <Item>oguricap_tiemline_ab</Item>
+      </matchTags>
+      <restrictions/>
+      <expressions/>
+      <expressionSet/>
+      <lodThresh0 value="0.00000000"/>
+      <lodThresh1 value="0.00000000"/>
+      <slodColor value="0xFF6075AB"/>
+      <slodLayer value="0"/>
+      <shaderId value="0"/>
+      <useTintPalette value="false"/>
+    </Item>
+    <Item> 
+      <slodMask value="0"/>
+      <slodMask1 value="0"/>
+      <slodMask2 value="0"/>
+      <guid>oguricap_ab</guid>
+      <guidHd>oguricap_ab</guidHd>
+      <propertyTags/>
+      <matchTags>
+        <Item>oguricap_ab</Item>
+      </matchTags>
+      <restrictions/>
+      <expressions/>
+      <expressionSet/>
+      <lodThresh0 value="0.00000000"/>
+      <lodThresh1 value="0.00000000"/>
+      <slodColor value="0xFF6075AB"/>
+      <slodLayer value="0"/>
+      <shaderId value="0"/>
+      <useTintPalette value="false"/>
+    </Item>
+  </albedoFemale>
+  <normalFemale>
+    <Item>  
+      <slodMask value="0"/>
+      <slodMask1 value="0"/>
+      <slodMask2 value="0"/>
+      <guid>oguricap_nm</guid>
+      <guidHd>oguricap_nm</guidHd>
+      <propertyTags/>
+      <matchTags>
+        <Item>oguricap_nm</Item>
+      </matchTags>
+      <restrictions/>
+      <expressions/>
+      <expressionSet/>
+      <lodThresh0 value="0.00000000"/>
+      <lodThresh1 value="0.00000000"/>
+      <slodColor value="0xFF6075AB"/>
+      <slodLayer value="0"/>
+      <shaderId value="0"/>
+      <useTintPalette value="false"/>
+    </Item>
+  </normalFemale>
+  <materialFemale>
+    <Item>  
+      <slodMask value="0"/>
+      <slodMask1 value="0"/>
+      <slodMask2 value="0"/>
+      <guid>oguricap_m</guid>
+      <guidHd>oguricap_m</guidHd>
+      <propertyTags/>
+      <matchTags>
+        <Item>oguricap_m</Item>
+      </matchTags>
+      <restrictions/>
+      <expressions/>
+      <expressionSet/>
+      <lodThresh0 value="0.00000000"/>
+      <lodThresh1 value="0.00000000"/>
+      <slodColor value="0xFF6075AB"/>
+      <slodLayer value="0"/>
+      <shaderId value="0"/>
+      <useTintPalette value="false"/>
+    </Item>
+  </materialFemale>
+  <tints/>
+</0x1EDEE47E>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<0x04BD672F>
+  <outfits>
+    <Item> <!-- Mary Linton 0 -->
+      <name>0xDA5BCCE3</name>
+      <ethnicity>Caucasian</ethnicity>
+      <slodDwd>SLOD_FEMALE</slodDwd>
+      <voiceGroup/>
+      <damagePack/>
+      <goreType/>
+      <scale value="1.00000000"/>
+      <cutsceneScale value="0.00000000"/>
+      <scaleRandomOffset value="0.00000000"/>
+      <coatShine value="0.00000000"/>
+      <coatShineBase value="0.00000000"/>
+      <coatShineMin value="0.00000000"/>
+      <coatShineMax value="1.00000000"/>
+      <eyeRedness value="0.00000000"/>
+      <removeLimbBone>ID_INVALID</removeLimbBone>
+      <fullOutfit value="true"/>
+      <priorityLoad value="false"/>
+      <preStream value="false"/>
+      <assets/>
+      <explicitAssets>
+       <Item>
+          <drawable>uma_supercreek_em</drawable>
+          <albedo>supercreek_ab</albedo>
+          <normal>supercreek_nm</normal>
+          <material>supercreek_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>uma_supercreek_fr</drawable>
+          <albedo>supercreek_ab</albedo>
+          <normal>supercreek_nm</normal>
+          <material>supercreek_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>uma_supercreek_CUT</drawable>
+          <albedo>supercreek_ab</albedo>
+          <normal>supercreek_nm</normal>
+          <material>supercreek_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>uma_supercreek_fr</drawable>
+          <albedo>supercreek_ab</albedo>
+          <normal>supercreek_nm</normal>
+          <material>supercreek_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+       <Item>
+          <drawable>supercreek_tiemline</drawable>
+          <albedo>supercreek_tiemline_ab</albedo>
+          <normal>supercreek_nm</normal>
+          <material>supercreek_m</material>
+          <palette/>
+          <tint0 value="0"/>
+          <tint1 value="0"/>
+          <tint2 value="0"/>
+          <probability value="255"/>
+        </Item>
+        <Item>
+          <drawable>cs_karen_fs1_head_000</drawable>
+          <albedo>CS_KAREN_FS1_HEAD_000_C0_100_ab</albedo>
+          <normal>CS_KAREN_FS1_HEAD_000_C0_000_NM</normal>
+          <material>CS_KAREN_FS1_HEAD_000_C0_000_M</material>
+          <palette>METAPED_TINT_GENERIC</palette>
+          <tint0 value="39"/>
+          <tint1 value="144"/>
+          <tint2 value="145"/>
+          <probability value="255"/>
+        </Item>
+      </explicitAssets>
+      <expressions>
+        <Item>
+          <id value="38169"/>
+          <value value="-0.57000000"/>
+        </Item>
+        <Item>
+          <id value="52553"/>
+          <value value="0.000001000"/>
+        </Item>
+      </expressions>
+      <subOutfits/>
+      <variations/>
+      <tags/>
+      <UNK_MEMBER_0x645032CC/>
+    </Item>
+  </outfits>
+  <voiceGroup/>
+  <pulverizeVfx/>
+  <goreType>NONE</goreType>
+  <type>MPT_FEMALE</type>
+  <version value="28"/>
+  <allowRandomExpressions value="false"/>
+</0x04BD672F>

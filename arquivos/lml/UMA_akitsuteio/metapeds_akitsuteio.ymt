@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<CPedModelInfo__InitDataList>
+  <InitDatas>
+ <Item>
+    <Name>akitsuteio</Name>
+     <UNK_MEMBER_0xED93B6E6>
+        <Item>0xCBDF2E86</Item>
+      </UNK_MEMBER_0xED93B6E6>
+      <UNK_MEMBER_0x93124EBD>META_Base_MrsAdler</UNK_MEMBER_0x93124EBD>
+      <ClipDictionaryName>0x3ADB3357</ClipDictionaryName>
+      <BlendShapeFileName>0x3ADB3357</BlendShapeFileName>
+      <ExpressionSetName>0x656C54F3</ExpressionSetName>
+      <Pedtype>0x0CDC5452</Pedtype>
+      <MovementClipSet/>
+      <UNK_MEMBER_0xD282B498>0xE4DF46D5</UNK_MEMBER_0xD282B498>
+      <FullBodyDamageClipSet>0x838DB51E</FullBodyDamageClipSet>
+      <AdditiveDamageClipSet>0x0F91B440</AdditiveDamageClipSet>
+      <UNK_MEMBER_0xF656E7CC>0x7D8FE881</UNK_MEMBER_0xF656E7CC>
+      <UNK_MEMBER_0x33EE71A3>0x7D8FE881</UNK_MEMBER_0x33EE71A3>
+      <UNK_MEMBER_0x7B02F627>0x7D8FE881</UNK_MEMBER_0x7B02F627>
+      <UNK_MEMBER_0xDF0E1FB5>0xD7AE28D0</UNK_MEMBER_0xDF0E1FB5>
+      <FacialClipsetGroupName>0x24EACA9E</FacialClipsetGroupName>
+      <DefaultVisemeClipSet>0xC63F4B73</DefaultVisemeClipSet>
+      <SidestepClipSet>0x7D8FE881</SidestepClipSet>
+      <PoseMatcherName>Male</PoseMatcherName>
+      <GetupSetHash>0x0427AE27</GetupSetHash>
+      <UNK_MEMBER_0x23932AF8>Smoker</UNK_MEMBER_0x23932AF8>
+      <CreatureMetadataName>0x13E4E3DB</CreatureMetadataName>
+      <UNK_MEMBER_0x3207FDF6>0x3ADB3357</UNK_MEMBER_0x3207FDF6>
+      <DecisionMakerName>0xE4DF46D5</DecisionMakerName>
+      <UNK_MEMBER_0xC4E3A8E3>0x4A7F0E41</UNK_MEMBER_0xC4E3A8E3>
+      <MotionTaskDataSetName>0xA122F760</MotionTaskDataSetName>
+      <DefaultTaskDataSetName>0xA122F760</DefaultTaskDataSetName>
+      <PedCapsuleName>0x0B57B5CA</PedCapsuleName>
+      <PedLayoutName/>
+      <PedComponentSetName>0x6F0783F5</PedComponentSetName>
+      <PedIKSettingsName/>
+      <TaskDataName/>
+      <UNK_MEMBER_0x2799400B>0xA122F760</UNK_MEMBER_0x2799400B>
+      <UNK_MEMBER_0x0CE51A59>0xA122F760</UNK_MEMBER_0x0CE51A59>
+      <AmbulanceShouldRespondTo value="true"/>
+      <CanRideBikeWithNoHelmet value="false"/>
+      <CanSpawnInCar value="true"/>
+      <bOnlyBulkyItemVariations value="false"/>
+      <RelationshipGroup>0x8A33CDCF</RelationshipGroup>
+      <NavCapabilitiesName>0xA122F760</NavCapabilitiesName>
+      <UNK_MEMBER_0x8854D62B>0xE4DF46D5</UNK_MEMBER_0x8854D62B>
+      <PerceptionInfo>0xD2DD1178</PerceptionInfo>
+      <DefaultBrawlingStyle>0x78BAEF07</DefaultBrawlingStyle>
+      <DefaultUnarmedWeapon>0xA2719263</DefaultUnarmedWeapon>
+      <UNK_MEMBER_0x1003DA71>0x4FC75164</UNK_MEMBER_0x1003DA71>
+      <UNK_MEMBER_0x493CCA96>0x7507FC63</UNK_MEMBER_0x493CCA96>
+      <UNK_MEMBER_0x9ED31CFA/>
+      <UNK_MEMBER_0x3295E70B>0xF6A70676</UNK_MEMBER_0x3295E70B>
+      <UNK_MEMBER_0x72595C32/>
+      <UNK_MEMBER_0xC06661DE/>
+      <UNK_MEMBER_0x9E63E6ED>0x4A59C18F</UNK_MEMBER_0x9E63E6ED>
+      <UNK_MEMBER_0x7BA672C7>0x4A7F0E41</UNK_MEMBER_0x7BA672C7>
+      <Personality>0x48C58E62</Personality>
+      <UNK_MEMBER_0x20BCF02E>0xA122F760</UNK_MEMBER_0x20BCF02E>
+      <DefaultWeaponLoadout>0xAFEF2A99</DefaultWeaponLoadout>
+      <UNK_MEMBER_0x936A1503/>
+      <UNK_MEMBER_0x44F4F2CA/>
+      <HealthConfigHash>HEALTH_SP_PLAYER</HealthConfigHash>
+      <UNK_MEMBER_0x895861DA>0x329A704E</UNK_MEMBER_0x895861DA>
+      <UNK_MEMBER_0xB2FE2EDF>0xD5F4ABD8</UNK_MEMBER_0xB2FE2EDF>
+      <CombatInfo>0xE4DF46D5</CombatInfo>
+      <UNK_MEMBER_0x3CF2AF47>0xE4DF46D5</UNK_MEMBER_0x3CF2AF47>
+      <VfxInfoName>0x4591D546</VfxInfoName>
+      <AmbientClipsForFlee>0x6CF6FC6A</AmbientClipsForFlee>
+      <UNK_MEMBER_0x4752713E>0x34F0AA5C</UNK_MEMBER_0x4752713E>
+      <UNK_MEMBER_0x43D57FD3 value="false"/>
+      <UNK_MEMBER_0x33C11C3E/>
+      <UNK_MEMBER_0x3A9416C6 type="NULL"/>
+      <Radio1>RADIO_GENRE_OFF</Radio1>
+      <Radio2>RADIO_GENRE_OFF</Radio2>
+      <MinActivationImpulse value="20.00000000"/>
+      <Stubble value="0.00000000"/>
+      <UNK_MEMBER_0x0AB020BB value="0.00000000"/>
+      <UNK_MEMBER_0x6CB11C3A value="0.00000000"/>
+      <HDDist value="0.00000000"/>
+      <UNK_MEMBER_0xC5691DF9 value="-1.00000000"/>
+      <UNK_MEMBER_0xC6AF94A8 value="0.00000000"/>
+      <UNK_MEMBER_0x5B0BE8DC value="false"/>
+      <UNK_MEMBER_0xBBF6D3B6>0x295A7FE1</UNK_MEMBER_0xBBF6D3B6>
+      <Scale value="1.00000000"/>
+      <UNK_MEMBER_0x48AE8418 value="1.00000000"/>
+      <UNK_MEMBER_0x809961BB value="0.00000000"/>
+      <KilledPerceptionRangeModifer value="-1.00000000"/>
+      <Sexiness/>
+      <UNK_MEMBER_0x7F0093DA/>
+      <UNK_MEMBER_0x9294E79C>0xDC8DCE18</UNK_MEMBER_0x9294E79C>
+      <UNK_MEMBER_0x6899D915>0x22D02028</UNK_MEMBER_0x6899D915>
+      <MaxPassengersInCar value="0"/>
+      <ExternallyDrivenDOFs>ROOT_HEIGHT 0x0D1468A6 0xBFBF32BD</ExternallyDrivenDOFs>
+   <PedVoiceGroup>arthur_pvg</PedVoiceGroup>
+      <AnimalAudioObject/>
+      <UNK_MEMBER_0x8C9CCCEB/>
+      <UNK_MEMBER_0x7C337DA0>0xD209712F</UNK_MEMBER_0x7C337DA0>
+      <BreathingSettingsName>human</BreathingSettingsName>
+      <AbilityType>SAT_DEADEYE</AbilityType>
+      <SecondaryAbilityType>SAT_EAGLE_EYE</SecondaryAbilityType>
+      <SuperlodType>slod_human</SuperlodType>
+      <ScenarioPopStreamingSlot>SCENARIO_POP_STREAMING_NORMAL</ScenarioPopStreamingSlot>
+      <DefaultSpawningPreference>DSP_NORMAL</DefaultSpawningPreference>
+      <SpawnRange>SR_Default</SpawnRange>
+      <TrackPed value="true"/>
+      <TrackerPathWidth value="1.00000000"/>
+      <lodDistances content="float_array">
+        0.00000000
+        0.00000000
+        0.00000000
+      </lodDistances>
+      <UNK_MEMBER_0xF45D226F value="0"/>
+      <AttributeSet>0xD140B2FB</AttributeSet>
+      <UNK_MEMBER_0xC6D90BC4/>
+      <UNK_MEMBER_0x120C7AC8 value="0"/>
+      <UNK_MEMBER_0x187E18E5 value="50.00000000"/>
+      <UNK_MEMBER_0x15FD61AA value="80.00000000"/>
+      <UNK_MEMBER_0x2FC486F7 value="1.00000000"/>
+      <UNK_MEMBER_0xCFFE931E value="false"/>
+      <UNK_MEMBER_0xA5229965 value="false"/>
+    </Item>
+  </InitDatas>
+</CPedModelInfo__InitDataList>

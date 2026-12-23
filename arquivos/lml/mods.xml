@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModsManager>
+  <Mods>
+    <Mod folder="UMA_Agnes Tachyon">
+      <Name>Agnes</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="UMA_Manhattan Cafe">
+      <Name>cafe</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="UMA_specialweek">
+      <Name>specialweek</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="UMA_goldship">
+      <Name>goldship</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="UMA_oguricap">
+      <Name>oguricap</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="UMA_supercreek">
+      <Name>supercreek</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="UMA_haruurara">
+      <Name>haruurara</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="UMA_matikane">
+      <Name>matikane</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="UMA_akitsuteio">
+      <Name>akitsuteio</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+  </Mods>
+  <LoadOrder>
+    <Mod>UMA_Agnes Tachyon</Mod>
+    <Mod>UMA_Manhattan Cafe</Mod>
+    <Mod>UMA_specialweek</Mod>
+    <Mod>UMA_goldship</Mod>
+    <Mod>UMA_oguricap</Mod>
+    <Mod>UMA_supercreek</Mod>
+    <Mod>UMA_haruurara</Mod>
+    <Mod>UMA_matikane</Mod>
+    <Mod>UMA_akitsuteio</Mod>
+  </LoadOrder>
+</ModsManager>

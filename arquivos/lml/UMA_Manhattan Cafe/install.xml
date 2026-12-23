@@ -1,0 +1,16 @@
+<EasyInstall>
+    <Name>cafe</Name>
+    <Author>sexymicah</Author>
+    <Version>1.0.0</Version>
+    <Link></Link>
+    <Metadata>
+    </Metadata>
+    <Resources>
+            <Resource>
+    <DataFile type="PED_METADATA_FILE">metapeds_cafe.ymt</DataFile>
+	    <StreamingFiles>UMA</StreamingFiles>
+			<DataFile type="LML_RPF_MANIFEST">cafe.ymf</DataFile>
+            <DataFile type="METAPED_ASSETS">assets_uma_cafe.ymt</DataFile>
+        </Resource>
+    </Resources>
+</EasyInstall>

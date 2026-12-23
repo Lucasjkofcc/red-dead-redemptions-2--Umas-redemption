@@ -1,0 +1,38 @@
+RED DEAD REDEMPTION 2: UMAS REDEMPTION
+======================================
+Vire uma Umamusume no modo historia. Feito para a versao 1.0.1491.50 do jogo. Nao use no online.
+
+INSTALAR (Windows 10/11)
+  1. Feche o jogo e extraia o ZIP inteiro.
+  2. Abra INSTALAR.bat com dois cliques. Se ele nao achar o jogo, cole a pasta onde fica o RDR2.exe.
+     Se o Windows mostrar "O Windows protegeu o computador": Mais informacoes > Executar assim mesmo.
+     Se faltar permissao: botao direito em INSTALAR.bat > Executar como administrador.
+  3. Se aparecer que falta o Visual C++ ou o .NET 4.8, instale pelo link mostrado.
+
+INSTALAR (Linux)
+  1. Feche o jogo e abra um terminal nesta pasta.
+  2. bash instalar.sh
+     ou: bash instalar.sh "/pasta/do/jogo"
+  3. So na primeira vez em um prefixo novo do Wine/Proton: siga o aviso que aparece no final.
+
+REMOVER
+  Windows: DESINSTALAR.bat
+  Linux:   bash instalar.sh --desinstalar
+
+COMO USAR
+  F9 abre o menu. Setas escolhem, Enter confirma, Backspace fecha.
+  Personagens: Special Week, Gold Ship, Oguri Cap, Super Creek, Haru Urara, Matikanetannhauser,
+               Akitsu Teio, Agnes Tachyon e Manhattan Cafe.
+  Opcoes: Velocidade extra, Passada rapida, Estamina infinita, Voltar ao personagem original.
+  O que voce muda no menu vale ate fechar o jogo. Para ja abrir ligado, edite UmaMenu.ini
+  (por exemplo, Infinita=1 em [Estamina]).
+
+BOM SABER
+  - Ao morrer ou comecar uma missao, voce volta ao Arthur/John. Depois e so escolher de novo.
+  - Troque a pe, fora de missao. Faca um save separado antes de usar.
+  - Algo deu errado? Veja UmaMenu.log na pasta do jogo (ele e refeito a cada abertura).
+
+O QUE VEM JUNTO (de outros autores, com os direitos deles)
+  Ultimate ASI Loader (ThirteenAG), ScriptHookRDR2 (Rage Modding Collective),
+  Lenny's Mod Loader e NLog. Os modelos das personagens trazem o autor em cada install.xml.
+  Antes de publicar este pacote na internet, veja se os autores permitem redistribuir.
